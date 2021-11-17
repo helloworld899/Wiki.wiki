@@ -1,5 +1,5 @@
-# Welcome to the Wiki!
+# Welcome to the Wiki! | Kurs 2
 
-Här kommer jag att skriva ned de anteckningar från kursen "Systematisk programutveckling med Java".
+Här kommer jag att skriva ned de anteckningar från kurs 2 "Systematisk programutveckling med Java".
 ***
 
