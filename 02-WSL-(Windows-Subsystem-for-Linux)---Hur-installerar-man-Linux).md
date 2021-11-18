@@ -11,3 +11,9 @@ så bör man öppna BIOS --> gå till Settings och se till att **Hyper-V** är t
 Lösenordsprompter ger ingen visuell feedback i Linuxterminaler. Därför ser man ingenting när man skriver. Det är viktigt med små och stora bokstäver i Linnux (case sensitive). 
 
 *På Mac datorer har man redan något som heter Terminal och behöver därför inte göra dessa steg ovan.
+
+
+***
+
+Bios användes förr när vid start av Windows, en liten mjukvara som körs innan operativsystemet.
+Uefi används på senare år istället.
