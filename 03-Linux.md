@@ -1,4 +1,4 @@
-Vad är en dator?
+## Vad är en dator?
 
 Består av **processor, minne, lagring**.
 
