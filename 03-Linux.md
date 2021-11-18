@@ -11,7 +11,7 @@ Minne (RAM):
 -	Alla program man har ingång har laddats in till minnet. Och processer hämtar och lagrar info i minnet när du använder datorn.
 -	Startar man för många program samtidigt kan ens dator bli långsam. Det kan bero på att ditt arbetsminne tagit slut.
 
-Lagring = HDD (mekanisk hårddisk)/SSD (solid-state drive).
+Lagring = HDD (mekanisk hårddisk)/SSD (solid-state drive):
 -	Dessa hårddiskar finns i datorn för att spara info som sparas en längre tid.
 -	När din dator startar så läses info från HD till arbetsminnet.
 -	När du sparar ditt arbete sparas det till HD.
