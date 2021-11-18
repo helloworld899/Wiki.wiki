@@ -9,4 +9,5 @@ så bör man öppna BIOS --> gå till Settings och se till att **Hyper-V** är t
 6. När allt är klart så är appen Ubuntu skapad på datorn.
 7. Öppna Ubuntu och skapa ett användarnamn och lösenord
 Lösenordsprompter ger ingen visuell feedback i Linuxterminaler. Därför ser man ingenting när man skriver. Det är viktigt med små och stora bokstäver i Linnux (case sensitive). 
+
 *På Mac datorer har man redan något som heter Terminal och behöver därför inte göra dessa steg ovan.
