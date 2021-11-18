@@ -39,9 +39,9 @@ Hårdvara är ....
 Firmware är ....
 
 Olika ex. på OS:
-Microsoft Windows
-Linux (Ubuntu)
-Apple OSX
-Apple iOS
-Android
-BSD (NetBSD körs ofta på disk/tvättmaskiner), OpenBSD, FreeBSD används utav PS4) = detta kommer vi inte titta så mkt på i kursen.
+ *  Microsoft Windows
+ *  Linux (Ubuntu)
+ *  Apple OSX
+ *  Apple iOS
+ *  Android
+ *  BSD (NetBSD körs ofta på disk/tvättmaskiner), OpenBSD, FreeBSD används utav PS4) = detta kommer vi inte titta så mkt på i kursen.
