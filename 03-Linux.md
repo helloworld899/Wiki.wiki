@@ -45,3 +45,26 @@ Olika ex. på OS:
  *  Apple iOS
  *  Android
  *  BSD (NetBSD körs ofta på disk/tvättmaskiner), OpenBSD, FreeBSD används utav PS4) = detta kommer vi inte titta så mkt på i kursen.
+
+
+## Vad är Linux?
+
+Linnux är en OS men andra kanske säger att tekniskt så är Linux bara en relativ liten men viktig del av ett OS.
+-	Tekniskt sätt är Linux en kärna, skalet som användaren kan se.
+
+Det pratas ofta om två olika områden gällande till OS:
+-	Kernel-space = mjukvaran pratar med hårdvaran. 
+-	User-space =
+Kärnan är den som tar hand om resurshantering och partar med hårdvaran. 
+User- space är det program presenternas för användaren. 
+
+Linnux (vår kernel) är ett lager mellan vår hårdvara och alla program vi kör på datorn.
+
+Linnuzkärnan innehåller alla drivrutiner och agerar schemanläggare (Scheduler) som säger till när vilket program får prata med processorn.
+
+4 kärnor.
+
+Linuxkärnan styr när processorn pratar minnet och när saker skrivs till hårddisken.
+
+Linnux är open-source = öppen källkod vilket menas att vem som helst kan titta på koden och göra sina egna ändringar till den. Detta skiljer sig starkt…
+
