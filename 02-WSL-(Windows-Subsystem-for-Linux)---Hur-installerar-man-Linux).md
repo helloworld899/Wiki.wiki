@@ -16,4 +16,5 @@ Lösenordsprompter ger ingen visuell feedback i Linuxterminaler. Därför ser ma
 ***
 
 Bios användes förr vid start av Windows, en liten mjukvara som körs innan operativsystemet.
+
 Uefi används på senare år istället.
