@@ -1,3 +1,5 @@
+Vad är en dator?
+Består av processor, minne, lagring.
 
 Processor (CPU) = datorns hjärna som utför beräkningar:
 -	Kan vara byggda på olika sätt, vilket kallas för olika sorters arkitektur.
