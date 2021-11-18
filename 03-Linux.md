@@ -25,3 +25,23 @@ Lagring = HDD (mekanisk hårddisk)/SSD (solid-state drive):
 Övrigt: 
 -       En dator har flera interna och externa komponenter, ex:
         Grafikkort, nätverket, högtalare, mus etc. 
+
+
+## Vad är ett OS?
+
+Ett OS består av program drivrutiner och annan mjukvara som gör vår vardag enklare.
+Drivrutiner är kod skriver för att datorn ska ha stöd för specifik hårdvara.
+Alla exempel på hårdvara från tidigare presentationer kräver drivrutiner.
+(Hårdvara, mjukvara, firmware).
+
+Mjukvara är kod som lätt kod att skriva
+Hårdvara är ....
+Firmware är ....
+
+Olika ex. på OS:
+Microsoft Windows
+Linux (Ubuntu)
+Apple OSX
+Apple iOS
+Android
+BSD (NetBSD körs ofta på disk/tvättmaskiner), OpenBSD, FreeBSD används utav PS4) = detta kommer vi inte titta så mkt på i kursen.
