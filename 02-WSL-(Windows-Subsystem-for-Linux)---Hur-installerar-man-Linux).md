@@ -16,6 +16,6 @@ Lösenordsprompter ger ingen visuell feedback i Linuxterminaler. Därför ser ma
 
 ***
 
-Bios användes förr vid start av Windows, en liten mjukvara som körs innan operativsystemet.
+Bios användes förr vid start av Windows, en liten mjukvara som körs innan operativsystemet. Bios står för BASIC INPUT OUTPUT SYSTEM.
 
-Uefi används på senare år istället.
+UEFI används på senare år istället och är samma sak som BIOS fast med lite nyare teknik. 
