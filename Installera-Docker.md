@@ -3,7 +3,7 @@ Installationen gäller både Mac och Windows.
 1. Gå till https://docs.docker.com/desktop/windows/install/ om du har Windows. 
    Gå till https://docs.docker.com/desktop/mac/install/ om du har Mac. 
 
-   * Kom ihåg att WSL är en prerequisite till Docker. 
+   * Kom ihåg att WSL är en prerequisite(=förutsättning) till Docker. 
 
 2. Ladda ner installationsfilen till datorn. 
 
