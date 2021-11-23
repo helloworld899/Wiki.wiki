@@ -5,7 +5,7 @@ Installationen gäller både Mac och Windows.
 
    * Kom ihåg att WSL är en prerequisite(=förutsättning) till Docker. 
 
-2. Ladda ner installationsfilen till datorn. 
+2. Ladda ner installationsfilen till datorn och kör installationen. 
 
 GUI = grafiskt användargränssnitt (engelska: graphical user interface, GUI) är en metod för att underlätta interaktion mellan människa och dator. Detta typiskt genom bilder och grafiska element som utgör metaforer eller analogier till objekt i verkligheten.
 
