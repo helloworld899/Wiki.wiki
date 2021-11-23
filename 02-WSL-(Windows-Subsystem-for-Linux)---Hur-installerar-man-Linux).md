@@ -7,7 +7,7 @@ Hur installerar man Linux på datorn?
 5. Vid felmeddelande: _WslRegisterDistribution failed with error: 0x80370102_
 så bör man öppna BIOS --> gå till Settings och se till att **Hyper-V** är tillgänglig (från Disable to Enable). För att komma in på BIOS måste vi starta om datorn och därefter slå på funktionaliteten VT-d och VT-x.
 6. När allt är klart så är appen Ubuntu skapad på datorn.
-7. Öppna Ubuntu och skapa ett användarnamn och lösenord
+7. Öppna Ubuntu och skapa ett användarnamn och lösenord.
 Lösenordsprompter ger ingen visuell feedback i Linuxterminaler. Därför ser man ingenting när man skriver. Det är viktigt med små och stora bokstäver i Linnux (case sensitive). 
 
 *På Mac datorer har man redan något som heter Terminal och behöver därför inte göra dessa steg ovan.
