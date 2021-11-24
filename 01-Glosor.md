@@ -9,7 +9,7 @@
 #### [[IntelliJ  | IntelliJ]]
 #### Grundläggande API-utveckling
 #### Ramverket Spring
-#### GitHub
+#### [[Git & GitHub | Git & GitHub]]
 #### Versionshantering
 #### Byggservrar
 #### Dataintegration
