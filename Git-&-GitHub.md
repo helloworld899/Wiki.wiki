@@ -6,3 +6,11 @@ Till skillnad från andra versionskontrollsystem (VCS), som ofta spar en lista �
 
 ### **Vad är GitHub?**
 För att kunna hantera versionshanteringen externt används <ins>webbaserade plattformen</ins> GitHub. Här lagras koden <ins>molnbaserat</ins>. Det gör det lättare för utvecklare att jobba med samma projekt samtidigt och från olika håll, och ändå ha håll på kodändringar i realtid.
+
+
+***
+
+Med ett versionshanteringsprogram kan utvecklare hålla koll på:
+* Vilka ändringar som är gjorda och var
+* Vem som gjorde ändringen
+* När en specifik ändring gjordes
