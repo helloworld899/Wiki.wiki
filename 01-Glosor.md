@@ -14,4 +14,4 @@
 ### Dataintegration
 ### Felhantering
 ### Självtestande kod
-### [[ DevOps|https://github.com/helloworld899/Wiki/wiki/DevOps]]
+### [[ DevOps|DevOps]]
