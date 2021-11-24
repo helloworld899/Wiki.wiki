@@ -15,5 +15,5 @@
 ### Dataintegration
 ### Felhantering
 ### Självtestande kod
-### [[Linux | Vad är Linux?]]
+### [[Linux |  04 Linux intro]]
 ### [[DevOps | DevOps]]
