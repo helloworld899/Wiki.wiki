@@ -14,3 +14,5 @@ Med ett versionshanteringsprogram kan utvecklare hålla koll på:
 * Vilka ändringar som är gjorda och var
 * Vem som gjorde ändringen
 * När en specifik ändring gjordes
+
+![](https://limetta.se/globalassets/lasvart/git-och-github/Versionshantering-med-Git-och-GitHub--vad-ar-det--Limetta-Digital-Agency.svg)
