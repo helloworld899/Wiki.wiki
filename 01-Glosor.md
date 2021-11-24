@@ -15,4 +15,5 @@
 ### Dataintegration
 ### Felhantering
 ### Självtestande kod
+### [[ Linux| Vad är Linnux?]]
 ### [[ DevOps|DevOps]]
