@@ -6,7 +6,7 @@
 ### Modellering med UML
 ### Systemdesign och programuppbyggnad
 ### Arkitektur och innehåll i Java EE
-### IntelliJ
+### [[IntelliJ  | IntelliJ]]
 ### Grundläggande API-utveckling
 ### Ramverket Spring
 ### GitHub
