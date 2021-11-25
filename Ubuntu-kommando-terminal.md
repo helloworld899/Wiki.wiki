@@ -71,6 +71,7 @@ Sedan gick jag till File --> Export Files or Selection to HTML.. --> och sedan h
 | --------------- | -------- |  
     GitTestJava
 > `ls` kommer lista alla filer inom directoryn.
+Jag skapade en GitTestJava-file som är sparad i mappen myproject1.
 
 
 
