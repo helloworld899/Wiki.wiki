@@ -19,6 +19,6 @@ Byt till överordnad katalog:
 
 $ cd ..
 
-Cancel ongoing process 
+Avrbyta en påbörjad process: 
 
 $ Ctr + C
