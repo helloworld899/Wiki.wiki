@@ -18,3 +18,7 @@ $ cd /
 Byt till överordnad katalog:
 
 $ cd ..
+
+Cancel ongoing process 
+
+$ Ctr + C
