@@ -26,3 +26,12 @@ $ Ctr + C
 För att installera senaste uppdaterade version av Ubuntu:
 
 sudo apt-get update && sudo apt-get upgrade -y
+
+Make a new directory:
+
+$ mkdir [namnge mappen]
+
+Change to the current working directory.
+
+$ cd 
+
