@@ -1,0 +1,1 @@
+Kommandon är program som gör olika saker.
