@@ -23,3 +23,7 @@ GNU = är projektet som gör mycket mjukvara som används i Linux. GNU har skapa
 > `man` = manual. Ex. man cat, man ls, man cp osv...
 
 > `ls -l` eller `ls -l -t` eller `ls -lt` = (flaggor)
+
+> `touch` skapar en fil. Ex. `touch test.txt`  
+Skriver man sedan `nano test. txt` så kan man börja skriva något i filen test.  
+Därefter kan man skriva kommandot `cat test.txt` för att printa ut det i terminalen.
