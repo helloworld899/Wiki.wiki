@@ -21,3 +21,6 @@ så får du versionsnumret.
 Bash är ett Unix-skal och kommandospråk, och är standardskalet på Linux (Ubuntu etc.) och OS X. I lekmannatermer kallas git som körs på terminalen på vilken Linux-enhet som helst git bash.
 
 Git Bash emulerar en bash-miljö på Windows. Den låter dig använda alla git-funktioner på kommandoraden plus de flesta vanliga unix-kommandon. Användbart om du är van vid Linux och vill behålla samma vanor.
+
+### Git GUI
+Git GUI är ett grafiskt användargränssnitt som låter dig använda Git utan att röra kommandoraden
