@@ -52,7 +52,8 @@ Olika ex. på OS:
 Linnux är en OS men andra kanske säger att tekniskt så är Linux bara en relativ liten men viktig del av ett OS.
 -	Tekniskt sätt är Linux en kärna, skalet som användaren kan se.
 
--       Det finns mer än 600 olika OS (distros) för Linux som man kan välja mellan.
+* Det finns mer än 600 olika OS (distros) för Linux som man kan välja mellan.   
+I vår klass har vi laddat ner senaste ver. av Ubuntu.
 
 Det pratas ofta om två olika områden gällande till OS:
 -	Kernel-space = mjukvaran pratar med hårdvaran. 
