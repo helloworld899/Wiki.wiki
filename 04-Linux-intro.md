@@ -53,7 +53,7 @@ Linnux är en OS men andra kanske säger att tekniskt så är Linux bara en rela
 -	Tekniskt sätt är Linux en kärna, skalet som användaren kan se.
 
 * Det finns mer än 600 olika OS (distros) för Linux som man kan välja mellan.   
-I vår klass har vi laddat ner senaste ver. av Ubuntu.
+I vår klass har vi laddat ner senaste ver. av Ubuntu. Läs längre ner vid Linuxdistar.
 
 Det pratas ofta om två olika områden gällande till OS:
 -	Kernel-space = mjukvaran pratar med hårdvaran. 
