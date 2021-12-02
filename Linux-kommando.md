@@ -27,3 +27,7 @@ GNU = är projektet som gör mycket mjukvara som används i Linux. GNU har skapa
 > `touch` skapar en fil. Ex. `touch test.txt`  
 Skriver man sedan `nano test. txt` så kan man börja skriva något i filen test.  
 Därefter kan man skriva kommandot `cat test.txt` för att printa ut det i terminalen.
+
+> `rm` = ta bort filer
+
+> `rmdir` = ta bort mappar
