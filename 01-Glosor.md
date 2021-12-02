@@ -17,3 +17,6 @@
 #### Självtestande kod
 #### [[Linux |  https://github.com/helloworld899/Wiki/wiki/04-Linux-intro#vad-%C3%A4r-linux]]
 #### [[DevOps | DevOps]]
+#### Issues
+#### Forka
+#### PR (Pull request)
