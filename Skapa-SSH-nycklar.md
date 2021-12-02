@@ -4,4 +4,6 @@
 
 2. Kopiera bara den delen som är markerad: Your public key has been saved in **/c/nsfs/delta/.ssh/id_xxxxxx.pub**
 
-3. 
+3. Skriv in cat /c/nsfs/delta/.ssh/id_xxxxxx.pub
+
+4. Kopiera sedan den långa texten in på GitHubs settings --> SSH and GPG Keys
