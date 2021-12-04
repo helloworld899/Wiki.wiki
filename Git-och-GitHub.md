@@ -16,3 +16,17 @@ Med ett versionshanteringsprogram kan utvecklare hålla koll på:
 * När en specifik ändring gjordes
 
 ![](https://limetta.se/globalassets/lasvart/git-och-github/Versionshantering-med-Git-och-GitHub--vad-ar-det--Limetta-Digital-Agency.svg)
+
+
+***  
+
+
+
+### Att installera Git i Ubuntu
+
+1. Skriv `sudo apt update` (detta uppdaterar listan av tillgängliga program som installeras)
+2. Skriv `sudo apt install git`
+
+**Alternativt:**  
+Använd Git-bash. Även docker-kommandon fungerar där.
+
