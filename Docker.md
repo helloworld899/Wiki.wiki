@@ -1,3 +1,25 @@
+## Om Docker
+
+Varför vill vi göra en image? En vanlig grej en kan höra vid programmeringsarbeten är "det fungerar på min dator". Ofta för att du kanske har en annan version av ett program än vad din kollega har. Ibland är det lätt att hitta - ibland inte. Med images så kan vi "skicka hela vår dator" till kollegan.
+
+När vi skapar images så är det också väldigt explicit vad de innehåller. När vi skapar en egen image så listar vi exakt vad vi vill använda, så om någon annan vill återskapa din image så har de receptet.
+
+I den här kursen kommer vi fokusera på att använda Docker som ett utvecklingsvertyg, men som vi tittat på förra veckan så används det också ofta i produktionsmiljöer. Det kommer ni gå in på mer i framtida kurser.
+
+Kommandon jag använde:
+- docker build -t namnetpåminimage . (Kräver att du har en Dockerfile)
+- docker run minimage
+- docker run --rm minimage
+- docker tag minimage bjocom/minimage:0.1
+- laddade upp via Docker Desktop
+- ladda ner till din dator med docker pull bjocom/minimage:01
+
+Glosor:
+- jar
+- image
+- container
+
+
 ## Vad är Docker? 
 Det är annat sätt att göra vitalisering med hjälp av containers. 
 
