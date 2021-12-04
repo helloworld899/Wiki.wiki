@@ -23,6 +23,8 @@ När man startar CLI:t så är man inne i den container som körs, och på så v
 
 Till skillnad från Windows Ubuntu som innehåller mycket saker som är förberedda åt oss, där promptern är snällare och skriver vilken användare som är inloggad osv så är man med Ubuntu Container inloggade som root, vi är alltså superanvändaren direkt och att den containern är otrolig nerskalad.
 
+* Man kan även i Ubuntus terminal skriva `docker ps` eller `docker ps -a` för att se vilka images som är igång eller ej.
+
 ### Varför är Docker bra?
 
 
