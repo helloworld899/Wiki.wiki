@@ -34,7 +34,22 @@ Terminalen kommer då skriva ut:
 9. Kommando `git status` visar mer info.   
  ![](https://serving.photos.photobox.com/110634800f1ca183ab9c78b1f62b81c81bef8b30d88d68106cb29d28f5388b05f2d1c6d9.jpg)
     >  Exempelvis i detta fall att man kommer vara på branch **master**, inga commits ännu 
-    >      (inte gjort något med repot än), 
+    >      (inte gjort något med repot än)  
+
+10. Vi kan börja lägga till `git add README.md` till att bli en del av nästa commit. Skriv `git status igen`.   
+![](https://serving.photos.photobox.com/230038916d8012edd26d03b303efe8e38f7157ff84d4ec0eeb8883030ee491485945786a.jpg)
+> Man jobbar alltså i flera steg med Git. Vad man nu kan se är att README.md har lagts till git och lade till den i våran **staging area**.   
+"Ändringar som kommer att bli comittade" är alltså --> new files: README.md  
+
+11. Kör kommandot `git commit` för att spara den här informationen och skapa en commit. Tryck ENTER.
+
+12. Vi är då inne på GNU Nano. Vi ska då skriva ett commit meddelande. Vad är det för sorts ändring vi har gjort? Spar filen genom att trycka ^X och sedan ENTER.  
+> Nu står det att en fil har ändrats, och att en ny rad har lagts till. 
+
+13- 
+
+
+
 
 
 
