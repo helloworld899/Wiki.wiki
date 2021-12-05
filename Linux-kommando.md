@@ -12,7 +12,7 @@ GNU = är projektet som gör mycket mjukvara som används i Linux. GNU har skapa
 
 > `^` = heter Circumflex betyder det att man ska hålla in Ctr.
 
-> `Cat` = Cat kommandot kan användas för att slå samman flera filer och skriva ut resultatet (eller en enda fil) på skärmen eller i en ny fil.
+> `Cat` = (concatenate files/att sätta samman) Cat kommandot kan användas för att slå samman flera filer och skriva ut resultatet (eller en enda fil) på skärmen eller i en ny fil.
 
 > `pwd` = (print working directory) Visa namnet på den katalog där du 
 
@@ -22,12 +22,16 @@ GNU = är projektet som gör mycket mjukvara som används i Linux. GNU har skapa
 
 > `man` = manual. Ex. man cat, man ls, man cp osv...
 
-> `ls -l` eller `ls -l -t` eller `ls -lt` = (flaggor)
+> `ls -l` eller `ls -l -t` eller `ls -lt` = (flaggor) visar samma sak 
 
-> `touch` skapar en fil. Ex. `touch test.txt`  
-Skriver man sedan `nano test. txt` så kan man börja skriva något i filen test.  
-Därefter kan man skriva kommandot `cat test.txt` för att printa ut det i terminalen.
+> `ls` och `ls .` = är samma sak
 
-> `rm` = ta bort filer
+> `mv` = (move) flyttar en fil till annan mapp osv. 
 
-> `rmdir` = ta bort mappar
+> `/` = för att söka i manualen.
+
+> `..` = mappen ovanför i hierarkin 
+
+> ` .` = samma mapp du står i.
+
+> `rm` = (remove) tar bort filer eller directories
