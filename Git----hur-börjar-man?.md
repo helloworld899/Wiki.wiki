@@ -1,8 +1,8 @@
 Komma igång med Git, så hur gör man?
 
 1. Skapa ett nytt repo och ha den public.  
-> En repository (repo) är en plats där det lagrar vår kod.
-> Git är decentraliserad då det finns repon på flera ställen med samma kod i. Man kan därför skapa ett repo lokalt på ens egna dator, och sedan ladda upp det till GitHub. Så rent tekniskt har man då en repo på ens dator och en repo hos GitHub som blir tillgängligt för andra. 
+    > En repository (repo) är en plats där det lagrar vår kod.
+    > Git är decentraliserad då det finns repon på flera ställen med samma kod i. Man kan därför skapa ett repo lokalt på ens egna dator, och sedan ladda upp det till GitHub. Så rent tekniskt har man då en repo på ens dator och en repo hos GitHub som blir tillgängligt för andra. 
 
 2. _Se bild nedan_     
 * Första delen med Git kommandon är om man ska skapa ett helt nytt repo.   
@@ -11,10 +11,10 @@ Komma igång med Git, så hur gör man?
 ![](https://serving.photos.photobox.com/71352895bdad9679d0a1875d3916441b01b3d21c5b2ebf443b35ddaf38a32df56c7364e2.jpg)
 
 3. Det man kan göra sedan är att öppna IntelliJ, skapa ett nytt projekt, och döp det till vad som helst.
-> Koda något litet.
+    > Koda något litet.
 
 4. Gå sedan tillbaka till Git (Ubuntu) och se till att du står i samma filmapp som du skapade din IntelliJ projekt.
-> Testa skriv in `tree`. Det kan hjälpa oss att visa oss vad vi har framför oss. 
+    > Testa skriv in `tree`. Det kan hjälpa oss att visa oss vad vi har framför oss. 
 
 5. Skriv `cat src/Main.java` för att kolla vad Main.java innehåller.  
 Kommandot `cat` kan kombineras endast med filer och inte directories.
@@ -22,6 +22,26 @@ Kommandot `cat` kan kombineras endast med filer och inte directories.
 6. Gå tillbaka till webbläsaren så som bilden ovan visar och följ instruktionerna med att lägga till en README.md file.  
 Kopiera `echo "# JavaGitDockerDemo" >> README.md` och klista in i terminalen. ENTER.  
 Kör `ls` igen och då kan du se att en README.md file har skapats i mappen. 
+
+7. Nästa steg är att skriva `git init` i terminalen.  
+Terminalen kommer då skriva ut:  
+   > Initialized empty Git repository in....  
+
+   Var vaksam på att det slutet av katalogadressen nu har lagt till .git i `JavaGitDockerDemo/.git/`  
+
+8. Kommando `ls -a` visar de dolda mapparna som har en punkt framför.
+
+9. Kommando `git status` visar mer info.   
+ ![](https://serving.photos.photobox.com/110634800f1ca183ab9c78b1f62b81c81bef8b30d88d68106cb29d28f5388b05f2d1c6d9.jpg)
+    >  Exempelvis i detta fall att man kommer vara på branch **master**, inga commits ännu 
+    >      (inte gjort något med repot än), 
+
+
+
+
+
+
+
 
 
 
