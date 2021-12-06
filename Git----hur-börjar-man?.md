@@ -55,7 +55,7 @@ Terminalen kommer då skriva ut:
 > `git remote add origin ssh://git@github.com:helloworld899/JavaGitDockerDemo.git` för att vi lägger till en remote/en adress till en plats vi vill skicka information till.
 > Det ska alltid vara SSH för att ladda upp. 
 
-16. Sista steget är att vi gör en Push. Push laddar upp koden. 
+16. Sista steget är att vi gör en Push. Push laddar upp koden.  
 `git push -u origin main`
 
 
