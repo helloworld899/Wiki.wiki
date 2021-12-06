@@ -45,6 +45,8 @@ GNU = är projektet som gör mycket mjukvara som används i Linux. GNU har skapa
 
 > `ps` = visar de aktuella processerna som körs
 
+> `ps auxf` = 
+
 > `grep` = låter dig söka i hela textfilen
 
 > `history` =  historik på alla dina tidigare angivna kommandon
