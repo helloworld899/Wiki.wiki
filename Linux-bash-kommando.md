@@ -5,7 +5,7 @@ Kommandon är program som gör olika saker.
 
 > `Ctr + W` suddar ut ordet före markören. 
 
-> `^` = heter Circumflex betyder det att man ska hålla in Ctr.
+> `^` = heter Circumflex, betyder att man ska hålla in Ctr.
 
 > `pwd` = (print working directory) Visa namnet på den katalog där du ***
 
