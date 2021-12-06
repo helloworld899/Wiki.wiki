@@ -23,15 +23,15 @@ Kommandon är program som gör olika saker.
 > `ls -l` eller `ls -l -t` eller `ls -lt` = (flaggor) visar samma sak   
 visar listan i långform.
 
-> `ls` och `ls .`
+> `ls` och `ls .` = betyder samma sak
 
 > `mv` = (move) flyttar en fil till annan mapp osv/Byta namn på filer/mappar ***
 
-> `which` =  ***
+> `which` =  visar var nästa kommando finns lagrad ***
 
 > `whoami` = visar namnet på den för närvarande inloggade användaren. ***
 
-> `id` =  ***
+> `id` =   visar vilken användare ***
 
 > `nano` =  öppnar en text editor. Ex. **nano anteckningar** (nano är namnet på programmet och anteckningar är ett argument till programmet.   ***
 
