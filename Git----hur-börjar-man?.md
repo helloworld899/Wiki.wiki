@@ -75,6 +75,8 @@ Terminalen kommer då skriva ut:
 
 `git branch` = Skapar en branch/Listar alla branches
 
+`git remote` = Kopplar lokalt repo till github repo så datorn vet var den ska skicka ändringar
+
 `git push` = Pushar gjorda commits till github
 
 `git status` = Visar vilka filer som har gjorts ändringar i, och vilka man valt ska läggas till git om man pushar
@@ -84,8 +86,6 @@ Terminalen kommer då skriva ut:
 `git pull` = Hämtar gjorda ändringar till lokalt repo från github
 
 `git merge` = Slår ihop två stycken branches till en
-
-`git remote` = Kopplar lokalt repo till github repo så datorn vet var den ska skicka ändringar
 
 `git clone` = Klonar ett repo från github
 
