@@ -73,11 +73,13 @@ Terminalen kommer då skriva ut:
 
 `git commit` = Gör en commit till repositorit
 
+`git branch` = Skapar en branch/Listar alla branches
+
+`git push` = Pushar gjorda commits till github
+
 `git status` = Visar vilka filer som har gjorts ändringar i, och vilka man valt ska läggas till git om man pushar
 
 `git log` = Visar commit loggar
-
-`git push` = Pushar gjorda commits till github
 
 `git pull` = Hämtar gjorda ändringar till lokalt repo från github
 
@@ -92,8 +94,6 @@ Terminalen kommer då skriva ut:
 `git blame <fil>` =
 
 `git diff` = Kollar skillnaden mellan commits, filer och branches
-
-`git branch` = Skapar en branch/Listar alla branches
 
 `git checkout` = Byter till en annan branch/Skapar ny branch och byter till den branchen
 
