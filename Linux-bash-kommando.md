@@ -7,31 +7,37 @@ Kommandon är program som gör olika saker.
 
 > `^` = heter Circumflex betyder det att man ska hålla in Ctr.
 
-> `pwd` = (print working directory) Visa namnet på den katalog där du 
+> `pwd` = (print working directory) Visa namnet på den katalog där du ***
 
-> `mkdir` = (makedirectory) Skapa en ny filkatalog under katalogen där du står
+> `mkdir` = (makedirectory) Skapa en ny filkatalog under katalogen där du står  ***
 
-> `cd` = Ändra vilken katalog du står i
+> `cd` = För att byta katalog  ***
 
-> `man` = manual. Ex. man cat, man ls, man cp osv...
+> `cd ..` = gå upp en katalog där du befinner dig för närvarande.
 
-> `ls -l` eller `ls -l -t` eller `ls -lt` = (flaggor) visar samma sak 
+> `man` = manual. Ex. man cat, man ls, man cp osv... ***
 
-> `ls` och `ls .` = är samma sak
+> `ls` =  lista filerna i den aktuella katalogen (mappen) du befinner dig i.  ***
+ ls -a = detta kommer att visa ALLA filer i en aktuell katalog, även dolda filer som dot-filer.
 
-> `mv` = (move) flyttar en fil till annan mapp osv/Byta namn på filer/mappar
+> `ls -l` eller `ls -l -t` eller `ls -lt` = (flaggor) visar samma sak   
+visar listan i långform.
 
-> `which` =
+> `ls` och `ls .`
 
-> `whoami` =
+> `mv` = (move) flyttar en fil till annan mapp osv/Byta namn på filer/mappar ***
 
-> `id` =
+> `which` =  ***
 
-> `nano` =  öppnar en text editor. Ex. **nano anteckningar** (nano är namnet på programmet och anteckningar är ett argument till programmet. 
+> `whoami` = ***
+
+> `id` =  ***
+
+> `nano` =  öppnar en text editor. Ex. **nano anteckningar** (nano är namnet på programmet och anteckningar är ett argument till programmet.   ***
 
 GNU = är projektet som gör mycket mjukvara som används i Linux. GNU har skapat text redigeraren Nano och i nuvarande läge har den version 4.8.
 
-> `cat` = (concatenate files/att sätta samman) Cat kommandot kan användas för att slå samman flera filer och skriva ut resultatet (eller en enda fil) på skärmen eller i en ny fil.
+> `cat` = (concatenate files/att sätta samman) Cat kommandot kan användas för att slå samman flera filer och skriva ut resultatet (eller en enda fil) på skärmen eller i en ny fil. ***
 
 > `apt` =
 
