@@ -58,7 +58,7 @@ Till skillnad från Windows Ubuntu som innehåller mycket saker som är förbere
 
 ***
 
-### Kommandon
+# Kommandon
 
 > Skriver man `docker ps` i Ubuntu terminalen så kan man se vilka docker containers som är igång.
 
@@ -77,5 +77,17 @@ Till skillnad från Windows Ubuntu som innehåller mycket saker som är förbere
 > `apt`  
 Ex. `apt install tree`  
 Vid felmeddelanden så behöver man uppdatera, skriv då `apt update` och testa därefter igen med `apt install tree`
+
+> `docker pull <image>` = Hämtar image från dockerhub per default.
+
+> `docker ps` = Visar vilka containers som är igång
+
+> `docker rm <id|namn på container>` = Tar bort en container
+
+> `docker images` = Visar alla images som finns hämtade
+
+> `docker rmi` <id|namn på image> = Tar bort en image
+
+> `docker run` <image name> = Kör din image i en container
 
 
