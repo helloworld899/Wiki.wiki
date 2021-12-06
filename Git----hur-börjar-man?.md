@@ -56,15 +56,10 @@ Terminalen kommer då skriva ut:
 > Det ska alltid vara SSH för att ladda upp. 
 
 16. Sista steget är att vi gör en Push. Push laddar upp koden.  
-`git push -u origin main`
+`git push -u origin main`  
+> Vi har härmed lagt upp README filen men inte lagt upp vår kod ännu.
 
-
-
-
-
-
-
-
+17. Vi gör om samma steg igen som i steg 10. och lägger till resten som är rödmarkerade. Kör sedan Git status igen. Kör sedan steg 11 igen osv. 
 
 
 
