@@ -39,7 +39,7 @@ GNU = är projektet som gör mycket mjukvara som används i Linux. GNU har skapa
 
 > `cat` = (concatenate files/att sätta samman) Cat kommandot kan användas för att slå samman flera filer och skriva ut resultatet (eller en enda fil) på skärmen eller i en ny fil. ***
 
-> `apt` =
+> `apt` =  installera, uppdatera, ta bort och på annat sätt hantera deb-paket 
 
 > `top` = gör om terminalen till en UI som visar omfattande information om din CPU och dator. Den visar Processer som körs, när dem körs, hur länge dem körts hur, mycket utav CPU'n varje process drar m.m.
 
