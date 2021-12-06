@@ -41,12 +41,23 @@ Terminalen kommer då skriva ut:
 > Man jobbar alltså i flera steg med Git. Vad man nu kan se är att README.md har lagts till git och lade till den i våran **staging area**.   
 "Ändringar som kommer att bli comittade" är alltså --> new files: README.md  
 
-11. Kör kommandot `git commit` för att spara den här informationen och skapa en commit. Tryck ENTER.
+11. Kör kommandot `git commit` för att spara den här informationen och just skapa en commit. Tryck ENTER.
 
-12. Vi är då inne på GNU Nano. Vi ska då skriva ett commit meddelande. Vad är det för sorts ändring vi har gjort? Spar filen genom att trycka ^X och sedan ENTER.  
+12. Vi är då inne på GNU Nano. Vi ska då skriva ett commit meddelande. Vad är det för sorts ändring vi har gjort? Skriv det och spar filen genom att trycka ^X och sedan ENTER.  
 > Nu står det att en fil har ändrats, och att en ny rad har lagts till. 
 
-13- 
+13. Kör `git status` och `git log` för att se ändringarna som gjorts.
+
+14. Man kan även köra kommandot `git commit -m "first comment"` för att slippa skriva i texteditorn Nano och istället direkt comitta och skriva meddelande samtidigt. 
+
+15. Nästa steg med kommandot `git remote add origin git@github.com:helloworld899/JavaGitDockerDemo.git` gör att vi lägger till en remote (med andra ord, var vill du skicka koden någonstans?).  
+> För så som det ser ut just nu så finns det ingen anslutning till varandra med det som gjorts i Git hittills och i GitHub.  
+> `git remote add origin ssh://git@github.com:helloworld899/JavaGitDockerDemo.git` för att vi lägger till en remote/en adress till en plats vi vill skicka information till.
+> Det ska alltid vara SSH för att ladda upp. 
+
+16. Sista steget är att vi gör en Push. Push laddar upp koden. 
+`git push -u origin main`
+
 
 
 
