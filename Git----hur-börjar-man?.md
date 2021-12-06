@@ -67,7 +67,7 @@ Terminalen kommer då skriva ut:
 
 # Git kommando 
 
-`git init` = Skapar ett git repositori i mappen då står i på din dator
+`git init` = Skapar en tom git-repository i mappen man vill ha den (typiskt mappen man har sin källkod i).
 
 `git add` = Lägger till filen till repositorit
 
