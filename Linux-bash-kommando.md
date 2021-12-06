@@ -29,7 +29,7 @@ visar listan i långform.
 
 > `which` =  ***
 
-> `whoami` = ***
+> `whoami` = visar namnet på den för närvarande inloggade användaren. ***
 
 > `id` =  ***
 
@@ -41,19 +41,21 @@ GNU = är projektet som gör mycket mjukvara som används i Linux. GNU har skapa
 
 > `apt` =
 
-> `top` =
+> `top` = gör om terminalen till en UI som visar omfattande information om din CPU och dator. Den visar Processer som körs, när dem körs, hur länge dem körts hur, mycket utav CPU'n varje process drar m.m.
 
-> `ps` =
+> `ps` = visar de aktuella processerna som körs
 
 > `grep` = låter dig söka i hela textfilen
 
 > `history` =  historik på alla dina tidigare angivna kommandon
 
-> `cp` =
+> `cp` = (copy) används för att skapa kopia av en befintlig fil eller katalog. Man anger två argument när man använder kommandot, sökvägen till filen som ska kopieras och sökväg till kopian. Precis som för cd kan man ange absoluta eller relativa sökvägar
 
 > `diff` =  gör en jämförande analys av innehåll i två filer
 
 > `wget` =  gör det lättare att ladda ner alla typer av filer från internet.
+
+> `sudo` = tillåter dig till att bli root (admin) och på så sätt kunna utföra speciella kommandon. Vanligen behöver man skriva in sitt lösenord (sitt eget) vid användning av sudo.
 
 > `/` = för att söka i manualen.
 
