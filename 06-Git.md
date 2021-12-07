@@ -1,4 +1,4 @@
-**Komma igång med Git, så börjar man?**
+*Komma igång med Git, så börjar man?**
  
 
 
@@ -122,21 +122,47 @@ Efter stegen 1 och 2 ovan kan du börja med:
 
 KLART.
 
-
-
-
 ***
+
+# Arbeta med grenar i filarkivet
+_Källa: http://www.uedata.com/sv/teknik/gitman_
+
+Innehållet i filarkivet utgörs hittills av de filer som finns efter att du i tur och ordning överlämnat ett antal ändringsmängder till filarkivet. Ett annat sätt att uttrycka detta är att det finns ett enda punkt där du gör ändringar i filarkivet och det finns en entydig stegvis väg från ett tomt filarkiv till det läge filarkivet nu befinner sig i och som du nu utvecklar.
+Ibland finns det goda skäl att samtidigt bedriva utvecklingen på flera punkter i filarkivet. Varje sådan utvecklingspunkt sägs ligga på en separat gren i filarkivet. Ofta finns det då en gren som anses vara den huvudsakliga utvecklingsvägen mot framtiden. Den grenen kallas ofta för stam (på engelska: trunk) och andra grenar börjar ofta på stammen. Vanliga skäl för att ha grenar från stammen är att vi vill
+
+* Experimentera med något nytt: Vi vill separera experimentella ändringar från utvecklingens huvudspår så vi lätt kan kassera dess experiment utan att för evigt spara historiken för dessa tillsammans med de utvecklingssteg som behålls för framtiden på stammen.   
+* Underhålla något gammalt: Vi vill sprida en viss version av vårt projekt och därefter ha möjlighet att göra fixar på denna (gamla) version utan att blanda ihop dessa fixar med huvudutveckligen på stammen där problemet kan ha en helt annan lösning.
+
+## Git branch
+För att visa alla grenar som finns i filarkivet så använder du kommandot "git branch". I listan som då visas finns en stjärna framför namnet på den aktuella grenen på vilken du befinner dig. I ett git-arkiv finns alltid en gren som heter master. Du bör använda den som stam i dina filarkiv. För att skapa en ny gren med namnet GRENNAMN som börjar där du för tillfället står så använder du kommandot "git branch GRENNAMN".   
+
+Om en gren har tjänat ut sitt syfte och du inte längre vill ha kvar den ens för referensändamål så kan du ta bort den med "git branch -d GRENNAMN" eller "git branch -D GRENNAMN". Skillnaden mellan dessa två alternativ är att "-d" har en automatiskt kontroll som gör att den bara fungerar om alla ändringsmängder som ingår i grenen även ingår i någon annan gren och borttagningen av grenen därför inte medför att några ändringar går förlorade. Om du istället väljer att använda "-D" så sker ingen sådan kontroll. Alla ändringar som finns endast på grenen du tar bort försvinner därför helt. Tänk efter noga innan du använder detta.   
+
+För att visualisera vilka grenar som finns är det praktiskt att använda programmet "gitk". Normalt visas dock bara den aktuella grenen. För att se alla grenar kör du "gitk --all".
+
+## Git checkout
+För att byta från en utvecklingsgren till en annan så använder du kommandot "git checkout GRENNAMN". Detta är i det stora hela rakt fram men det underlättar ibland att förstå mer i detalj vad som händer när du byter gren. Till att börja med måste du då ha klart för dig att GRENNAMN i checkout-kommandot avser den senast överlämnade ändringsmängden (senaste "commit") för grenen ifråga. Detta kallas grenens huvud. Betydelsen av att byta till en annan grens huvud är därför entydig om du inte har gjort några ändringar i det aktuella trädet och den aktuella ändringsmängden är tom. Det aktuella trädet är då identiskt med den nuvarande grenens huvud och checkout-kommandot ändrar bara det aktuella trädets innehåll mellan de olika grenarnas huvud.   
+
+Vad händer vid checkout om trädet inte är rent git stash och git pop (på samma gren) Markeringslistan är gemensamma för alla grenar. Listan över vilka filer som följs är gemensam för alla grenar. checkout av tag eller commitid kräver git branch för ändringar.   
+
+## Git merge
+Automatically commits if ok git reset --hard HEAD git reset --hard ORIG_HEAD
+***
+
+
 
 # Git kommando 
 
 `git init` = Skapar en tom git-repository i mappen man vill ha den (typiskt mappen man har sin källkod i).
 
-`git add` = Lägger till filen till repositorit
+`git add` = Lägger till filen till repositorit   
+> `add` används för att säga "vad ska vara en del av nästa commit?"
 
 `git commit` = Gör en commit till repositorit
 
 `git branch` = Skapar en branch/Listar alla branches  
-En branch är alltid kopplad till en remote. 
+En branch är alltid kopplad till en remote.   
+ - `switch` = byter branches 
 
 `git remote` = Kopplar lokalt repo till github repo så datorn vet var den ska skicka ändringar
 
@@ -154,9 +180,11 @@ En branch är alltid kopplad till en remote.
 
 `git show ` = visar detaljer om den senaste comitten 
 
-`git blame <fil>` =
+`git blame <FILNAMN>` = Du får en radvis listning av filen FILNAMN med information om vem som skrivit varje rad och vilket datum respektive rad har lagrats in i filarkivet.
 
 `git diff` = Kollar skillnaden mellan commits, filer och branches
+
+`git diff --cached` = Kollar skillnader mellan den aktuella ändringsmängden och den senast lagrade versionen i filarkivet 
 
 `git checkout` = Byter till en annan branch/Skapar ny branch och byter till den branchen
 
@@ -164,5 +192,8 @@ En branch är alltid kopplad till en remote.
 
 `nano .gitignore` = skapas en fil där man skriver namnet på den filen man vill ignonera. 
 
-`grep` = finner ord i java.filer.  
+`grep` = print lines matching a pattern
 > Exempelvis:  `grep Scanner src/JavaTest.java`
+
+`rebase` = reapply commits on top of another base tip
+
