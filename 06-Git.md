@@ -153,12 +153,12 @@ Automatically commits if ok git reset --hard HEAD git reset --hard ORIG_HEAD
 
 # Git kommando 
 
-`git init` = Skapar en tom git-repository i mappen man vill ha den (typiskt mappen man har sin källkod i).
+`git init` = Skapar en tom git-repository i mappen man vill ha den (typiskt mappen man har sin källkod i). ***
 
-`git add` = Lägger till filen till repositorit   
+`git add` = Lägger till filen till repositorit    ***
 > `add` används för att säga "vad ska vara en del av nästa commit?"
 
-`git commit` = Gör en commit till repositorit
+`git commit` = Gör en commit till repositorit ***
 
 `git branch` = Skapar en branch/Listar alla branches  
 En branch är alltid kopplad till en remote.   
@@ -166,17 +166,17 @@ En branch är alltid kopplad till en remote.
 
 `git remote` = Kopplar lokalt repo till github repo så datorn vet var den ska skicka ändringar
 
-`git push` = Pushar gjorda commits till github
+`git pull` = Hämtar gjorda ändringar till lokalt repo från Github  ***
 
-`git status` = Visar vilka filer som har gjorts ändringar i, och vilka man valt ska läggas till git om man pushar
+`git push` = Pushar gjorda commits till github  ***
 
-`git log` = Visar commit loggar 
+`git status` = Visar vilka filer som har gjorts ändringar i, och vilka man valt ska läggas till git om man pushar  ***
 
-`git pull` = Hämtar gjorda ändringar till lokalt repo från github
+`git log` = Visar commit loggar  ***
 
 `git merge` = Slår ihop två stycken branches till en
 
-`git clone` = Klonar ett repo från github
+`git clone` = Klonar ett repo från github  ***
 
 `git show ` = visar detaljer om den senaste comitten 
 
