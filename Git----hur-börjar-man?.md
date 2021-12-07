@@ -116,7 +116,7 @@ Tips är att skriva ````shell```` och då hjälper IntelliJ att förlägga och s
 
 `git status` = Visar vilka filer som har gjorts ändringar i, och vilka man valt ska läggas till git om man pushar
 
-`git log` = Visar commit loggar
+`git log` = Visar commit loggar 
 
 `git pull` = Hämtar gjorda ändringar till lokalt repo från github
 
@@ -124,7 +124,7 @@ Tips är att skriva ````shell```` och då hjälper IntelliJ att förlägga och s
 
 `git clone` = Klonar ett repo från github
 
-`git show ` =
+`git show ` = visar detaljer om den senaste comitten 
 
 `git blame <fil>` =
 
