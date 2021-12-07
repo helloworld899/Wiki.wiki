@@ -112,12 +112,13 @@ Efter stegen 1 och 2 ovan kan du börja med:
 1. Skapa ett tomt repo.
 
 2. Skriv in ` git remote add origin git@github.com:helloworld899/---namnpårepo---.git`   
-> Vid meddelande `fatal: remote origin already exists` så betyder det att det krockar med en annan repo med samma namn. Då måste man sätta rätt url på rätt repo genom att skriva   
-`git remote set-url origin git@github.com:helloworld899/---namnpårepo---.git`
+    > Vid meddelande `fatal: remote origin already exists` så betyder det att det krockar 
+    med en annan repo med samma namn. Då måste man sätta rätt url på rätt repo genom att 
+    skriva `git remote set-url origin git@github.com:helloworld899/---namnpårepo---.git`
 
-3. `git branch -M main`
+3. `git branch -M main`   
 
-4.` git push -u origin main  ` 
+4. `git push -u origin main` 
 
 KLART.
 
