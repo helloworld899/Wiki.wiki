@@ -161,3 +161,8 @@ En branch är alltid kopplad till en remote.
 `git checkout` = Byter till en annan branch/Skapar ny branch och byter till den branchen
 
 `git rebase` = Tar bort mina ändringar och lägger på ändringar i given branch och lägger på mina ändringar ovanför igen
+
+`nano .gitignore` = skapas en fil där man skriver namnet på den filen man vill ignonera. 
+
+`grep` = finner ord i java.filer.  
+> Exempelvis:  `grep Scanner src/JavaTest.java`
