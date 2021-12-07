@@ -105,8 +105,21 @@ Tips är att skriva ````shell```` och då hjälper IntelliJ att förlägga och s
 2. Gå till terminalen (ex. Ubuntu) och skriv `git clone https://github.com/zocom-bjorn-pettersson/CAWS21.wiki.git`.   
 > Tänk på att skriva wiki före .git i adressen. Terminalen kommer inte heller efterfråga någon SSH nyckeln eller nåt annat då detta är en publikt repo, vem som helst kan ladda ner det. 
 
+## Ladda upp andras repos
 
+Efter stegen 1 och 2 ovan kan du börja med:
 
+1. Skapa ett tomt repo.
+
+2. Skriv in ` git remote add origin git@github.com:helloworld899/---namnpårepo---.git`   
+> Vid meddelande `fatal: remote origin already exists` så betyder det att det krockar med en annan repo med samma namn. Då måste man sätta rätt url på rätt repo genom att skriva   
+`git remote set-url origin git@github.com:helloworld899/---namnpårepo---.git`
+
+3. `git branch -M main`
+
+4.` git push -u origin main  ` 
+
+KLART.
 
 
 
@@ -121,7 +134,8 @@ Tips är att skriva ````shell```` och då hjälper IntelliJ att förlägga och s
 
 `git commit` = Gör en commit till repositorit
 
-`git branch` = Skapar en branch/Listar alla branches
+`git branch` = Skapar en branch/Listar alla branches  
+En branch är alltid kopplad till en remote. 
 
 `git remote` = Kopplar lokalt repo till github repo så datorn vet var den ska skicka ändringar
 
