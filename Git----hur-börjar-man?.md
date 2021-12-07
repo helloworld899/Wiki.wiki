@@ -1,5 +1,5 @@
-# Komma igång med Git, så hur gör man?
-Hejsan 
+**Komma igång med Git, så hur gör man?**
+ 
 
 
 1. Skapa ett nytt repo och ha den public.  
@@ -65,14 +65,35 @@ Terminalen kommer då skriva ut:
 
 
 ***
-# Redigera sin wiki genom Git 
+
+# Redigera sin wiki genom Git (Git clone)
 
 1. Vi klonar ett repo första gången genom att skriva 
 > `git clone git@github.com:helloworld899/Wiki.wiki.git` (ssh)
 
-2. Det har nu laddats ner en mapp lokalt som heter **Wiki.wiki**.
+2. Det har nu laddats ner en mapp lokalt som heter **Wiki.wiki**.  
+Med `ls` kan man se allt som laddats ner från vår egna wiki. 
 
+3. Skriv `nano <filnamn.md>` för att kunna börja redigera och sedan spara.
 
+4. Skriv sedan `git status` för se ändringarna.
+
+5. `git commit` alternativt `git commit -m "textmeddelande"` för att committa. 
+
+6. `git status`
+
+7. `git push` för att skicka upp ändringen till GitHub.
+
+Klart.
+
+## Ändringar på IntelliJ
+
+1. Hitta mappen där du laddade ner din wiki.
+
+2. Högerklicka på en av md.filerna du vill ändra och öppna filen med IntelliJ. 
+
+3. Alternativt att du i mappen skapar en tom txt.fil och öppnar i IntelliJ.   
+Tips är att skriva `shell` och då hjälper IntelliJ att förlägga och strukturera din kod.
 
 
 
