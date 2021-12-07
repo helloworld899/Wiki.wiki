@@ -1,5 +1,5 @@
-# Komma igång med Git, så hur gör man?
-Hejsan 
+Komma igång med Git, så hur gör man?
+ 
 
 
 1. Skapa ett nytt repo och ha den public.  
