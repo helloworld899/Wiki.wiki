@@ -62,6 +62,18 @@ Terminalen kommer då skriva ut:
 17. Vi gör om samma steg igen som i steg 10. och lägger till resten som är rödmarkerade. Kör sedan Git status igen. Kör sedan steg 11 igen osv. 
 
 
+***
+# Redigera sin wiki genom Git 
+
+1. Vi klonar ett repo första gången genom att skriva 
+> `git clone git@github.com:helloworld899/Wiki.wiki.git` (ssh)
+
+2. Det har nu laddats ner en mapp lokalt som heter **Wiki.wiki**.
+
+
+
+
+
 
 ***
 
@@ -97,7 +109,7 @@ Terminalen kommer då skriva ut:
 
 `git checkout` = Byter till en annan branch/Skapar ny branch och byter till den branchen
 
-`git rebase` = Tar bort mina ändringar ocg lägger på ändringar i given branch och lägger på mina ändringar ovanför igen
+`git rebase` = Tar bort mina ändringar och lägger på ändringar i given branch och lägger på mina ändringar ovanför igen
 
 
 
