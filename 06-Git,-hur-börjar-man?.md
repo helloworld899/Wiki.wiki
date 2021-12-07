@@ -96,6 +96,19 @@ Klart.
 Tips är att skriva ````shell```` och då hjälper IntelliJ att förlägga och strukturera din kod.
 
 
+***
+
+# Ladda ner andras repon (utan att göra ändringar i dem)
+
+1. Kopiera HTTP adressen för den repon du vill ladda ner.
+
+2. Gå till terminalen (ex. Ubuntu) och skriv `git clone https://github.com/zocom-bjorn-pettersson/CAWS21.wiki.git`.   
+> Tänk på att skriva wiki före .git i adressen. Terminalen kommer inte heller efterfråga någon SSH nyckeln eller nåt annat då detta är en publikt repo, vem som helst kan ladda ner det. 
+
+
+
+
+
 
 
 ***
@@ -133,7 +146,3 @@ Tips är att skriva ````shell```` och då hjälper IntelliJ att förlägga och s
 `git checkout` = Byter till en annan branch/Skapar ny branch och byter till den branchen
 
 `git rebase` = Tar bort mina ändringar och lägger på ändringar i given branch och lägger på mina ändringar ovanför igen
-
-
-
-
