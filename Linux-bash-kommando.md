@@ -7,7 +7,7 @@ Kommandon är program som gör olika saker.
 
 > `^` = heter Circumflex, betyder att man ska hålla in Ctr.
 
-> `pwd` = (print working directory) Visa namnet på den katalog där du ***
+> `pwd` = (print working directory) Visar namnet på den katalog där du ***
 
 > `mkdir` = (makedirectory) Skapa en ny filkatalog under katalogen där du står  ***
 
@@ -17,7 +17,7 @@ Kommandon är program som gör olika saker.
 
 > `man` = manual. Ex. man cat, man ls, man cp osv... ***
 
-> `ls` =  lista filerna i den aktuella katalogen (mappen) du befinner dig i.  ***
+> `ls` =  listar filerna i den aktuella katalogen (mappen) du befinner dig i.  ***
  ls -a = detta kommer att visa ALLA filer i en aktuell katalog, även dolda filer som dot-filer.
 
 > `ls -l` eller `ls -l -t` eller `ls -lt` = (flaggor) visar samma sak   
@@ -66,4 +66,15 @@ GNU = är projektet som gör mycket mjukvara som används i Linux. GNU har skapa
 > ` .` = samma mapp du står i.
 
 > `rm` = (remove) tar bort filer eller directories
+
+
+# Linux skal
+
+Olika skal:
+* Bash-skal
+* Sh-skal
+* Zsh-skal
+> Olika skal har olika default beteenden. 
+
+> `env` = visar vilka miljövariabler vi har (ex. kan vi se färgkoderna till dem mappar vi ser i terminalen)
 
