@@ -59,6 +59,8 @@ GNU = är projektet som gör mycket mjukvara som används i Linux. GNU har skapa
 
 > `sudo` = tillåter dig till att bli root (admin) och på så sätt kunna utföra speciella kommandon. Vanligen behöver man skriva in sitt lösenord (sitt eget) vid användning av sudo.
 
+> `alias` = alias hej="ls"
+
 > `/` = för att söka i manualen.
 
 > `..` = mappen ovanför i hierarkin 
