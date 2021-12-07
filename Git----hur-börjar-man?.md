@@ -86,6 +86,14 @@ Med `ls` kan man se allt som laddats ner från vår egna wiki.
 
 Klart.
 
+## Ändringar på IntelliJ
+
+1. Hitta mappen där du laddade ner din wiki.
+
+2. Högerklicka på en av md.filerna du vill ändra och öppna filen med IntelliJ. 
+
+3. Alternativt att du i mappen skapar en tom txt.fil och öppnar i IntelliJ.
+
 
 
 ***
