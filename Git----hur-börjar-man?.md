@@ -92,7 +92,9 @@ Klart.
 
 2. Högerklicka på en av md.filerna du vill ändra och öppna filen med IntelliJ. 
 
-3. Alternativt att du i mappen skapar en tom txt.fil och öppnar i IntelliJ.
+3. Alternativt att du i mappen skapar en tom txt.fil och öppnar i IntelliJ.   
+Tips är att skriva `shell` och då hjälper IntelliJ att förlägga och strukturera din kod.
+
 
 
 
