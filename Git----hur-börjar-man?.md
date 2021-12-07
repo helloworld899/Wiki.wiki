@@ -1,4 +1,6 @@
-Komma igång med Git, så hur gör man?
+# Komma igång med Git, så hur gör man?
+Hejsan 
+
 
 1. Skapa ett nytt repo och ha den public.  
     > En repository (repo) är en plats där det lagrar vår kod.
