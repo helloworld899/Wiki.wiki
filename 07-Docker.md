@@ -4,7 +4,7 @@ Varför vill vi göra en image? En vanlig grej en kan höra vid programmeringsar
 
 När vi skapar images så är det också väldigt explicit vad de innehåller. När vi skapar en egen image så listar vi exakt vad vi vill använda, så om någon annan vill återskapa din image så har de receptet.
 
-I den här kursen kommer vi fokusera på att använda Docker som ett utvecklingsvertyg, men som vi tittat på förra veckan så används det också ofta i produktionsmiljöer. Det kommer ni gå in på mer i framtida kurser.
+I den här kursen kommer vi fokusera på att använda Docker som ett utvecklingsvertyg, men som vi tittat på förra veckan så används det också ofta i produktionsmiljöer. Det kommer vi gå in på mer i framtida kurser.
 
 Kommandon jag använde:
 - docker build -t namnetpåminimage . (Kräver att du har en Dockerfile)
