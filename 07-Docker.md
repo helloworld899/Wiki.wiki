@@ -80,8 +80,6 @@ Vid felmeddelanden så behöver man uppdatera, skriv då `apt update` och testa 
 
 > `docker pull <image>` = Hämtar image från dockerhub per default.
 
-> `docker ps` = Visar vilka containers som är igång
-
 > `docker rm <id|namn på container>` = Tar bort en container
 
 > `docker images` = Visar alla images som finns hämtade
