@@ -66,9 +66,9 @@ Till skillnad från Windows Ubuntu som innehåller mycket saker som är förbere
 
 > `docker rm + <CONTAINER ID>` = gör att man kan ta bort container.
 
-> `ls`
+> `ls` = lisar vilka containers som är igång
 
-> `pwd`
+> `pwd` = Present Working Directory
 
 > `id` = för se ens användare ID
 
