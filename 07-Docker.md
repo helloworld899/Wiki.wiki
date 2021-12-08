@@ -90,4 +90,6 @@ Vid felmeddelanden så behöver man uppdatera, skriv då `apt update` och testa 
 
 > `docker run` <image name> = Kör din image i en container
 
+> `docker run --rm` = automatically remove the container when it exits
+ 
 
