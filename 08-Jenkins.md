@@ -1,2 +1,3 @@
 ## Vad är Jenkins?
-Jenkins är en automatiserad server med öppen källkod. Det hjälper till att automatisera delar av mjukvaruutveckling relaterade till att bygga, testa och distribuera, vilket underlättar kontinuerlig integration och kontinuerlig leverans
+Jenkins är en automatiserad server med öppen källkod. Det hjälper till att automatisera delar av mjukvaruutveckling relaterade till att bygga, testa och distribuera, vilket underlättar kontinuerlig integration och kontinuerlig leverans.  
+Med Jenkins kan du bygga ditt projekt, testa och deploya det i dina olika miljöer.
