@@ -109,7 +109,7 @@ De två xx-en i listan ovan ersätts av nummer, vilka varierar beroende på vad 
 De vanligaste statuskoderna är:
 
 * **200:** En vanlig statuskod som betyder att HTTP-förfrågan är OK och att det har accepterats av servern.
-* ** 301:** Permanent omdirigering av klientens förfrågan till en annan URI (Uniform Resource Identifier). Denna kod används för att omdirigera trafik från en adress till en annan. Omdirigeringen kan ske internt på en sajt eller till en annan webbsida. Enligt 301 ska klienten använda den nya URI:n för framtida förfrågningar.
+* **301:** Permanent omdirigering av klientens förfrågan till en annan URI (Uniform Resource Identifier). Denna kod används för att omdirigera trafik från en adress till en annan. Omdirigeringen kan ske internt på en sajt eller till en annan webbsida. Enligt 301 ska klienten använda den nya URI:n för framtida förfrågningar.
 * **302, 303, 307:** Olika former av tillfällig omdirigering. Klienten ska enligt denna inte automatiskt vända sig till den nya URI:n för framtida förfrågningar.
 * **403:** Korrekt förfrågan, men servern accepterar den inte. Detta kan inträffa om klienten inte har tillräckliga rättigheter för att komma åt servern.
 * **404:** Målsidan kunde inte hittas.
