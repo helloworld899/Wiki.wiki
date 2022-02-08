@@ -8,7 +8,7 @@ Spring sköter infrastrukturen så att du kan fokusera på din applikation.
 
 # Spring MVC
 MVC är förkortning av (Model, View, Controller design pattern). I denna kurs har vi jobbat med Controller.  
-View kan få tillgång till modellen men det sker oftast genom en controller. När vi gör en förfrågan (request) genom vår controller för att få tillgång till vår modell. View går normaltvis inte direkt emot vår databas eller modell. 
+- View kan få tillgång till modellen men det sker oftast genom en controller. När vi gör en förfrågan (request) genom vår controller för att få tillgång till vår modell. View går normaltvis inte direkt emot vår databas eller modell. 
 
 ## RequestMapping
 Allt inom Spring MVC är associerad med en RequestMapping och det gäller 
