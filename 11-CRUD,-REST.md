@@ -72,4 +72,17 @@ Body -
  ]
 }
 ```
+
+GET-förfrågningar kan också användas för att läsa ett specifikt objekt, när det idär specificerat i begäran:  
+
+Begäran:  
+
+> GET http://www.myrestaurant.com/dishes/1223   
+> Svar: Statuskod - 200 (OK)
+
+Efter denna begäran har ingen information ändrats i databasen. Objektet med id1223 har hämtats från dishesresursen och inte ändrats.  
+När det inte finns några fel kommer GET att returnera HTML eller JSON för den önskade resursen, tillsammans med en 200 (OK) svarskod.  
+Om det finns ett fel kommer det oftast att returnera en 404 (NOT FOUND) svarskod.
+
+
 Källa: [What is Crud? - CodeAcademy](https://www.codecademy.com/article/what-is-crud)
