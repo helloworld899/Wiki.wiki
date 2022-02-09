@@ -5,12 +5,14 @@ När vi bygger API:er vill vi att våra modeller ska tillhandahålla fyra grundl
 
 CRUD-paradigmet är vanligt vid konstruktion av webbapplikationer, eftersom det ger ett minnesvärt ramverk för att påminna utvecklare om hur man konstruerar fullständiga, användbara modeller. Låt oss till exempel föreställa oss ett system för att hålla reda på biblioteksböcker. I denna hypotetiska biblioteksdatabasen kan vi föreställa oss att det skulle finnas en booksresurs som skulle lagra bookobjekt. Låt oss säga att bookobjektet ser ut så här:  
 
-> `“book”: {`  
->   `"id": <Integer>,`   
->   `“title”: <String>,`   
->   `“author”: <String>,`  
->   `“isbn”: <Integer>`   
-> `}`   
+```
+“book”: {
+  "id": <Integer>,
+  “title”: <String>,   
+  “author”: <String>,
+  “isbn”: <Integer>  
+}  
+```
 
 
 För att göra detta bibliotekssystem användbart skulle vi vilja se till att det fanns tydliga mekanismer för att slutföra CRUD-operationerna:
@@ -37,6 +39,37 @@ Om du anropar GET på samma information 10 gånger i rad bör du få samma svar 
 
 GET kan användas för att läsa en hel lista med objekt. Exempelvis:  
 
+Request:
 
+GET http://www.myrestaurant.com/dishes/
+Response: Status Code - 200 (OK)
 
+Body -
+```
+{
+  "dishes": [
+  {
+    "id": 1,
+    "name": “Spring Rolls”,
+    "price": 6
+  },
+  {
+    "id": 2,
+    "name": “Mozzarella Sticks”,
+    "price": 7
+  },
+ ...
+  {
+    "id": 1223,
+    "name": “Avocado Toast”,
+    "price": 8
+  },
+  {
+    "id": 1224,
+    "name": “Muesli and Yogurt”,
+    "price": 5
+  }
+ ]
+}
+```
 Källa: [What is Crud? - CodeAcademy](https://www.codecademy.com/article/what-is-crud)
