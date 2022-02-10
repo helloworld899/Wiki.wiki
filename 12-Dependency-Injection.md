@@ -1,5 +1,7 @@
 # Vad betyder DI?
 
+Dependency Injection är en grundläggande aspekt av Spring-ramverket , genom vilken Spring-containern "injicerar" objekt i andra objekt eller “dependencies”. Enkelt uttryckt tillåter detta lös koppling av komponenter och flyttar ansvaret för att hantera komponenterna över till containern.
+
 Dependency or dependent means relying on something for support. Like if I say we are relying too much on mobile phones than it means we are dependent on them.  
 So before getting to dependency injections, first let’s understand what a dependency in programming means.
 
