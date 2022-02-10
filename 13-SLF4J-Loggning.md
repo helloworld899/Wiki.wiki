@@ -7,12 +7,11 @@ Furthermore, it’s also quite useful to have the flexibility to not be tied to 
 
 This is the main purpose of SLF4J (Simple Logging Facade for Java) – a logging abstraction which helps to decouple your application from the underlying logger by allowing it to be plugged in – at runtime.
 
+```
+import org.slf4j.Logger;  
+import org.slf4j.LoggerFactory;   
 
-
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
-
-public class SimpleClass {
+public class SimpleClass {   
 
     Logger logger = LoggerFactory.getLogger(SimpleClass.class);
 
@@ -31,3 +30,4 @@ public class SimpleClass {
         return "done";
     }
 }
+```
