@@ -6,3 +6,28 @@ When you are first creating an application, you might not know what logging fram
 Furthermore, it’s also quite useful to have the flexibility to not be tied to a specific logging framework.
 
 This is the main purpose of SLF4J (Simple Logging Facade for Java) – a logging abstraction which helps to decouple your application from the underlying logger by allowing it to be plugged in – at runtime.
+
+
+
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
+public class SimpleClass {
+
+    Logger logger = LoggerFactory.getLogger(SimpleClass.class);
+
+    public String processList(List<String> list) {
+        logger.info("client requested process the following list: {}", list);
+
+        try {
+            logger.debug("Starting process");
+            // ...processing list here...
+            Thread.sleep(5000);
+        } catch (RuntimeException | InterruptedException e) {
+            logger.error("There was an issue processing the list.", e);
+        } finally {
+            logger.info("Finished processing");
+        }
+        return "done";
+    }
+}
