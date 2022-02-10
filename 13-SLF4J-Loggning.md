@@ -6,6 +6,7 @@ When you are first creating an application, you might not know what logging fram
 Furthermore, it’s also quite useful to have the flexibility to not be tied to a specific logging framework.
 
 This is the main purpose of SLF4J (Simple Logging Facade for Java) – a logging abstraction which helps to decouple your application from the underlying logger by allowing it to be plugged in – at runtime.
+Here is an example:
 
 ```
 import org.slf4j.Logger;  
