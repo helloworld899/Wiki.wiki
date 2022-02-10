@@ -11,6 +11,6 @@ In Java, before we can use methods of other classes, we first need to create the
  directly using the dependency is called dependency injection.**
 
 There are basically three types of dependency injection:  
-* constructor injection: the dependencies are provided through a class constructor.   (denna har vi gått igenom kursen)
+* `constructor injection: the dependencies are provided through a class constructor.   (denna har vi gått igenom kursen)`
 * setter injection: the client exposes a setter method that the injector uses to inject the dependency.   
 * interface injection: the dependency provides an injector method that will inject the dependency into any client passed to it. Clients must implement an interface that exposes a setter method that accepts the dependency.
